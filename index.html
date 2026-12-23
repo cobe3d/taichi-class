@@ -100,6 +100,8 @@ h1 { font-size: clamp(3rem, 7vw, 5.5rem); }
 .ways { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; }
 .ways a:not(.btn) { padding-block: .5rem; text-underline-offset: .3em; }
 
+footer { background: var(--leaf); color: #fff; padding-bottom: 1.5rem; font-size: 1rem; }
+
 @media (max-width: 800px) {
   .hero-grid, .two, .gallery, .huichun { grid-template-columns: 1fr; }
   .hero-grid { gap: 2.5rem; }
@@ -115,6 +117,19 @@ h1 { font-size: clamp(3rem, 7vw, 5.5rem); }
 @media (max-width: 600px) { .slot { grid-template-columns: max-content 1fr; gap: 1.2rem; padding-inline: 1.2rem; } .sun { cx: 835px; cy: 185px; r: 42px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
+<!-- Google Analytics：只在正式網站統計，在自己電腦上開啟不會計入 -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  if (location.hostname === 'cobe3d.github.io') {
+    const ga = document.createElement('script');
+    ga.async = true;
+    ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-PQWZERWGHL';
+    document.head.append(ga);
+    gtag('js', new Date());
+    gtag('config', 'G-PQWZERWGHL');
+  }
+</script>
 </head>
 <body>
 
@@ -140,7 +155,7 @@ h1 { font-size: clamp(3rem, 7vw, 5.5rem); }
       <div>
         <h1>早安，<br>一起打太極</h1>
         <p>從呼吸和站姿開始，<br>零基礎也能慢慢學。</p>
-        <a class="btn" href="#contact">免費報名</a>
+        <a class="btn" href="#contact" data-track="click_signup">免費報名</a>
       </div>
       <!-- 教練照片：把照片命名為 coach.jpg，放在 index.html 旁邊就會自動顯示 -->
       <figure class="photo">
@@ -204,11 +219,11 @@ h1 { font-size: clamp(3rem, 7vw, 5.5rem); }
 
       <!-- 太極回春動動介紹 -->
       <div id="huichun" class="huichun">
-        <a class="video" href="https://youtu.be/8pVlzTWj9a8" target="_blank" rel="noopener" aria-label="在 YouTube 觀看太極回春動動示範影片"><img src="huichun.jpg" width="1200" height="750" loading="lazy" alt="太極回春動動的練習畫面：畫面標出手要舉到的高度，並用語音提醒動作"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#24583a"/><path d="M40 29v42l34-21z" fill="#fff"/></svg></a>
+        <a class="video" data-track="click_video" href="https://youtu.be/8pVlzTWj9a8" target="_blank" rel="noopener" aria-label="在 YouTube 觀看太極回春動動示範影片"><img src="huichun.jpg" width="1200" height="750" loading="lazy" alt="太極回春動動的練習畫面：畫面標出手要舉到的高度，並用語音提醒動作"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#24583a"/><path d="M40 29v42l34-21z" fill="#fff"/></svg></a>
         <div>
           <h3>太極回春動動</h3>
           <p>胡育震教練自編的功法，適合初學者。對著電腦鏡頭練習，AI 會辨識您的姿勢，用畫面和語音提醒您怎麼調整。</p>
-          <a class="btn" href="https://youtu.be/8pVlzTWj9a8" target="_blank" rel="noopener">看示範影片</a>
+          <a class="btn" data-track="click_video" href="https://youtu.be/8pVlzTWj9a8" target="_blank" rel="noopener">看示範影片</a>
         </div>
       </div>
     </div>
@@ -221,7 +236,7 @@ h1 { font-size: clamp(3rem, 7vw, 5.5rem); }
         <h2>時間與地點</h2>
         <p>晚上班和早上班都在中正高工，集合位置不同。</p>
         <!-- 把 href 換成 Google 地圖的分享連結 -->
-        <a href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%AD%E6%AD%A3%E9%AB%98%E5%B7%A5" target="_blank" rel="noopener">在 Google 地圖查看</a>
+        <a data-track="click_map" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%AD%E6%AD%A3%E9%AB%98%E5%B7%A5" target="_blank" rel="noopener">在 Google 地圖查看</a>
       </div>
       <div>
         <div class="slot evening"><h3>晚上班</h3><p>每週一、三、五<br>晚上 19:30–21:00<br>中正高工籃球場</p></div>
@@ -235,13 +250,18 @@ h1 { font-size: clamp(3rem, 7vw, 5.5rem); }
   <section id="contact" class="section contact">
     <div class="wrap">
       <div><h2>免費教學</h2><p>打電話或加 LINE，告訴我們您想參加的時段。</p></div>
-      <div class="ways"><a class="btn" href="tel:0937680215">0937-680-215</a><a href="https://line.me/ti/p/~houdihu" target="_blank" rel="noopener">LINE ID：houdihu</a></div>
+      <div class="ways"><a class="btn" data-track="click_phone" href="tel:0937680215">0937-680-215</a><a data-track="click_line" href="https://line.me/ti/p/~houdihu" target="_blank" rel="noopener">LINE ID：houdihu</a></div>
     </div>
   </section>
 </main>
 
+<footer><p class="wrap">本站使用 Google Analytics 和 Cookie 統計瀏覽人數。</p></footer>
+
 <dialog class="viewer" aria-label="放大照片"><img src="data:," alt=""><button type="button">關閉</button></dialog>
 <script>
+  document.querySelectorAll('[data-track]').forEach(a =>
+    a.addEventListener('click', () => gtag('event', a.dataset.track)));
+
   const viewer = document.querySelector('.viewer'), big = viewer.querySelector('img');
   document.querySelectorAll('.awards a').forEach(a => a.addEventListener('click', e => {
     e.preventDefault();
