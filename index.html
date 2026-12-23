@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>太極回春動動｜胡育震 太極拳教學</title>
+<meta name="description" content="太極回春動動，胡育震教練太極拳教學：教練介紹、教學內容、上課時間與地點。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap">
+<style>
+:root {
+  --paper: #f7f8ef; --ink: #24402f; --leaf: #24583a;
+  --mist: #dfead2; --line: #c3d3b7; --sun: #f9c846;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--paper); color: var(--ink); font: 1.25rem/1.75 Huninn, "Microsoft JhengHei", "PingFang TC", sans-serif; }
+h1, h2, h3 { font-weight: 400; line-height: 1.3; text-wrap: balance; }
+h2 { font-size: clamp(2rem, 4vw, 2.75rem); }
+h3 { font-size: 1.6rem; }
+ul { list-style: none; }
+a { color: inherit; }
+a:focus-visible { outline: 4px solid var(--sun); outline-offset: 3px; }
+section { scroll-margin-top: 1rem; }
+.wrap { width: min(1200px, 100% - 3rem); margin-inline: auto; }
+.section { padding-block: clamp(3.5rem, 7vw, 6rem); }
+.btn { display: inline-block; background: var(--leaf); color: #fff; text-decoration: none; font-size: 1.4rem; padding: .8rem 2.2rem; border-radius: 3rem; }
+.btn:hover { background: #17402a; }
+
+/* 首屏 */
+.hero { position: relative; overflow: hidden; padding-bottom: 8rem; }
+.scene { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 2rem; padding-block: 1.5rem; }
+nav a { text-decoration: none; display: inline-block; padding: .4rem 0; }
+nav a:hover { text-decoration: underline; text-underline-offset: .4em; }
+nav div { display: flex; flex-wrap: wrap; gap: 0 1.8rem; }
+.hero-grid { display: grid; grid-template-columns: 1fr minmax(0, 400px); gap: 3rem; align-items: center; padding-top: 1.5rem; }
+h1 { font-size: clamp(3rem, 7vw, 5.5rem); }
+.hero p { font-size: 1.45rem; margin-block: 1.5rem 2rem; }
+.photo { position: relative; }
+.photo-frame { aspect-ratio: 43 / 58; border: 10px solid #fff; border-radius: 200px 200px 28px 28px; overflow: hidden; background: #cfe0c4; }
+.photo-frame img, .photo-frame svg { display: block; width: 100%; height: 100%; object-fit: cover; }
+.photo figcaption { position: absolute; left: 50%; bottom: -1.6rem; transform: translateX(-50%); background: #fff; border-radius: 1.2rem; padding: .5rem 1.8rem; text-align: center; white-space: nowrap; line-height: 1.4; }
+.photo figcaption strong { display: block; font-size: 1.8rem; font-weight: 400; }
+
+/* 教練資歷 */
+.two { display: grid; grid-template-columns: 1fr 1.5fr; gap: 2rem 4rem; }
+.two > div > p { margin-top: 1rem; }
+.facts li { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padding-block: 1.1rem; border-bottom: 2px solid var(--line); }
+.facts li:first-child { padding-top: .4rem; }
+.facts b { font-weight: 400; color: var(--leaf); font-size: 1.4rem; line-height: 1.5; }
+
+.awards { display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; margin-top: 1.8rem; }
+.awards a { display: block; aspect-ratio: 3 / 4; border-radius: .6rem; overflow: hidden; cursor: zoom-in; }
+.awards a:last-child { grid-column: span 2; aspect-ratio: auto; position: relative; }
+.awards img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.awards a:last-child img { position: absolute; inset: 0; }
+.awards a:hover img { opacity: .85; }
+.viewer { margin: auto; border: 0; background: none; max-width: 94vw; max-height: 96vh; text-align: center; }
+.viewer::backdrop { background: rgb(20 38 28 / .88); }
+.viewer img { display: block; max-width: 94vw; max-height: 82vh; margin-inline: auto; border-radius: .6rem; }
+.viewer button { margin: .8rem; padding: .5rem 2rem; border: 0; border-radius: 2rem; background: var(--sun); color: var(--ink); font: inherit; cursor: pointer; }
+
+.gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: clamp(2.5rem, 5vw, 4rem); }
+.gallery img { display: block; width: 100%; height: auto; border-radius: 1.5rem; }
+.gallery figcaption { margin-top: .6rem; }
+
+/* 教學內容 */
+.lessons { background: var(--mist); }
+.steps { margin-top: 2rem; border-top: 5px solid var(--sun); }
+.steps div { display: grid; grid-template-columns: 9rem repeat(3, 1fr); gap: .3rem 1.5rem; align-items: baseline; padding-block: 1.3rem; border-bottom: 2px solid #b9cfa9; }
+.steps dt { color: var(--leaf); }
+.steps dd { font-size: 1.7rem; line-height: 1.5; }
+
+.steps a { text-decoration-thickness: 2px; text-underline-offset: .3em; }
+.huichun { display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem; align-items: center; margin-top: clamp(3rem, 6vw, 5rem); scroll-margin-top: 1.5rem; }
+.huichun img { display: block; width: 100%; height: auto; border-radius: 1.5rem; }
+.huichun .btn { margin-top: 1.5rem; }
+.video { display: block; position: relative; }
+.video svg { position: absolute; inset: 0; margin: auto; width: 10%; opacity: .92; }
+.video:hover svg { opacity: 1; transform: scale(1.06); }
+.huichun h3 { font-size: clamp(1.8rem, 3vw, 2.2rem); margin-bottom: .8rem; }
+
+/* 時間地點 */
+.slot { background: #fff; border-radius: 1.5rem; padding: 1.4rem 1.8rem; margin-bottom: 1rem; display: grid; grid-template-columns: 9rem 1fr; align-items: baseline; gap: 1.6rem; }
+.slot h3 { color: var(--leaf); }
+.evening { background: #d9e2ee; }
+.evening h3 { color: #2b4468; }
+.morning { background: #fdefc0; }
+.place h2 { margin-top: .4rem; }
+.place a { display: inline-block; margin-top: .8rem; padding-block: .3rem; text-underline-offset: .3em; }
+
+/* 聯絡 */
+.contact { background: var(--leaf); color: #fff; }
+.contact .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 2rem; }
+.contact p { margin-top: .6rem; }
+.contact .btn { background: var(--sun); color: var(--ink); }
+.contact .btn:hover { background: #ffdb78; }
+.ways { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; }
+.ways a:not(.btn) { padding-block: .5rem; text-underline-offset: .3em; }
+
+@media (max-width: 800px) {
+  .hero-grid, .two, .gallery, .huichun { grid-template-columns: 1fr; }
+  .hero-grid { gap: 2.5rem; }
+  .huichun { gap: 1.5rem; }
+  .awards { grid-template-columns: repeat(3, 1fr); }
+  .awards a:last-child { grid-column: 1 / -1; aspect-ratio: 3 / 2; }
+  .photo { width: min(330px, 85%); margin-inline: auto; }
+  .steps div { grid-template-columns: 5.5rem 1fr; }
+  .steps dd { grid-column: 2; font-size: 1.5rem; }
+  .facts li { grid-template-columns: 4rem 1fr; }
+  nav div { width: 100%; justify-content: space-between; gap: 0 .5rem; font-size: 1.05rem; }
+}
+@media (max-width: 600px) { .slot { grid-template-columns: max-content 1fr; gap: 1.2rem; padding-inline: 1.2rem; } .sun { cx: 835px; cy: 185px; r: 42px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <svg class="scene" viewBox="0 0 1440 860" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#fdeeb8"/><stop offset="1" stop-color="#f3f6e4"/></linearGradient></defs>
+    <path fill="url(#sky)" d="M0 0h1440v860H0z"/>
+    <circle class="sun" cx="770" cy="230" r="90" fill="#f9c846"/>
+    <path fill="#d3e2c0" d="M0 560Q260 400 560 540T1080 470T1440 520V860H0z"/>
+    <path fill="#b3cfa2" d="M0 690Q340 590 720 680T1440 610V860H0z"/>
+    <path fill="#86b07d" d="M0 770Q400 700 800 765T1440 725V860H0z"/>
+    <g fill="#5e9160"><circle cx="735" cy="650" r="58"/><circle cx="790" cy="675" r="44"/><circle cx="1395" cy="610" r="80"/></g>
+    <path stroke="#4a6b48" stroke-width="10" d="M740 660v95M1395 620v120"/>
+    <path fill="#f7f8ef" d="M0 830Q360 780 720 825T1440 810V861H0z"/>
+  </svg>
+
+  <div class="wrap">
+    <nav aria-label="主選單">
+      <a href="#">太極回春動動</a>
+      <div><a href="#coach">教練資歷</a><a href="#lessons">教學內容</a><a href="#schedule">時間地點</a><a href="#contact">聯絡報名</a></div>
+    </nav>
+    <div class="hero-grid">
+      <div>
+        <h1>早安，<br>一起打太極</h1>
+        <p>從呼吸和站姿開始，<br>零基礎也能慢慢學。</p>
+        <a class="btn" href="#contact">免費報名</a>
+      </div>
+      <!-- 教練照片：把照片命名為 coach.jpg，放在 index.html 旁邊就會自動顯示 -->
+      <figure class="photo">
+        <div class="photo-frame">
+          <img src="coach.jpg" alt="胡育震教練的照片" onerror="this.hidden=true;this.style.display='none';this.nextElementSibling.style.display='block'">
+          <svg style="display:none" viewBox="0 0 400 540" preserveAspectRatio="xMidYMax slice" role="img" aria-label="教練照片預留位置">
+            <g fill="#5e8a63"><ellipse cx="200" cy="200" rx="66" ry="82"/><path d="M168 250h64v60q100 18 128 72q20 50 22 158H18q2-108 22-158q28-54 128-72z"/></g>
+            <text x="200" y="208" text-anchor="middle" font-size="24" fill="#fff">教練照片</text>
+          </svg>
+        </div>
+        <!-- 教練姓名（網頁最上方的 title 也要一起改） -->
+        <figcaption><strong>胡育震</strong>太極拳教練</figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- 教練資歷 -->
+  <section id="coach" class="section">
+    <div class="wrap two">
+      <div>
+        <h2>教練資歷</h2>
+        <p>胡育震教練師承黃秋蘭老師，教太極拳已有 20 年。每週在中正高工開課，全部免費，歡迎一起來練拳。</p>
+        <!-- 證書與獎牌：點縮圖可放大 -->
+        <div class="awards">
+          <a href="awards/dan-certificate.jpg"><img src="awards/dan-certificate.jpg" width="900" height="1200" loading="lazy" alt="中華民國太極拳總會段級鑑定證書，太極拳套路二段"></a>
+          <a href="awards/licenses.jpg"><img src="awards/licenses.jpg" width="900" height="1200" loading="lazy" alt="太極拳裁判證與教練證"></a>
+          <a href="awards/zhongzheng-cup.jpg"><img src="awards/zhongzheng-cup.jpg" width="831" height="1200" loading="lazy" alt="第21屆全國中正盃國武術錦標賽二十四式太極拳第一名金牌獎"></a>
+          <a href="awards/formosa-cup.jpg"><img src="awards/formosa-cup.jpg" width="900" height="1200" loading="lazy" alt="2006年福爾摩沙盃全國太極拳錦標賽二十四式太極拳第一名獎狀"></a>
+          <a href="awards/mayor-cup.jpg"><img src="awards/mayor-cup.jpg" width="900" height="1200" loading="lazy" alt="高雄市第18屆市長盃太極拳錦標賽二十四式太極拳第一名獎狀"></a>
+          <a href="awards/national-games.jpg"><img src="awards/national-games.jpg" width="900" height="1200" loading="lazy" alt="95年全民運動會高雄市男子組太極拳隊員證"></a>
+          <a href="awards/medals.jpg"><img src="awards/medals.jpg" width="1200" height="900" loading="lazy" alt="歷年太極拳比賽獎牌"></a>
+        </div>
+      </div>
+      <ul class="facts">
+        <li><b>年資</b>太極拳教學 20 年</li>
+        <li><b>師承</b>黃秋蘭老師</li>
+        <li><b>證照</b><span>國家級太極拳裁判、教練<br>太極拳鑑定二段</span></li>
+        <li><b>比賽</b><span>高雄市市長盃第一名<br>全國中正盃第一名<br>全國福爾摩沙盃第一名<br>全民運動會高雄市代表選手</span></li>
+        <li><b>經歷</b><span>屏東縣政府衛生局<br>太極拳講師、八段錦講師</span></li>
+      </ul>
+    </div>
+    <!-- 教學照片 -->
+    <div class="wrap gallery">
+      <figure><img src="class.jpg" width="1200" height="900" loading="lazy" alt="胡育震教練帶領學員一起練習太極拳"><figcaption>帶領學員練習太極拳</figcaption></figure>
+      <figure><img src="push-hands.jpg" width="1200" height="900" loading="lazy" alt="胡育震教練和學員面對面練習推手"><figcaption>推手教學</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 教學內容 -->
+  <section id="lessons" class="section lessons">
+    <div class="wrap">
+      <h2>教學內容</h2>
+      <dl class="steps">
+        <div><dt>基本功</dt><dd>鬆身八法</dd><dd><a href="#huichun">太極回春動動</a></dd></div>
+        <div><dt>拳架</dt><dd>37式太極拳</dd><dd>24式太極拳</dd><dd>99式太極拳</dd></div>
+        <div><dt>推手</dt><dd>太極推手</dd></div>
+        <div><dt>器械</dt><dd>太極劍</dd><dd>太極刀</dd><dd>功夫扇</dd></div>
+      </dl>
+
+      <!-- 太極回春動動介紹 -->
+      <div id="huichun" class="huichun">
+        <a class="video" href="https://youtu.be/8pVlzTWj9a8" target="_blank" rel="noopener" aria-label="在 YouTube 觀看太極回春動動示範影片"><img src="huichun.jpg" width="1200" height="750" loading="lazy" alt="太極回春動動的練習畫面：畫面標出手要舉到的高度，並用語音提醒動作"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#24583a"/><path d="M40 29v42l34-21z" fill="#fff"/></svg></a>
+        <div>
+          <h3>太極回春動動</h3>
+          <p>胡育震教練自編的功法，適合初學者。對著電腦鏡頭練習，AI 會辨識您的姿勢，用畫面和語音提醒您怎麼調整。</p>
+          <a class="btn" href="https://youtu.be/8pVlzTWj9a8" target="_blank" rel="noopener">看示範影片</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 時間與地點 -->
+  <section id="schedule" class="section">
+    <div class="wrap two">
+      <div class="place">
+        <h2>時間與地點</h2>
+        <p>晚上班和早上班都在中正高工，集合位置不同。</p>
+        <!-- 把 href 換成 Google 地圖的分享連結 -->
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%AD%E6%AD%A3%E9%AB%98%E5%B7%A5" target="_blank" rel="noopener">在 Google 地圖查看</a>
+      </div>
+      <div>
+        <div class="slot evening"><h3>晚上班</h3><p>每週一、三、五<br>晚上 19:30–21:00<br>中正高工籃球場</p></div>
+        <div class="slot morning"><h3>早上班</h3><p>每週一到週五<br>早上 7:30–9:00<br>中正高工樹林</p></div>
+        <p>請穿寬鬆衣物和平底鞋，並自備飲水。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 聯絡報名：電話要改兩處，tel: 後面和顯示的文字 -->
+  <section id="contact" class="section contact">
+    <div class="wrap">
+      <div><h2>免費教學</h2><p>打電話或加 LINE，告訴我們您想參加的時段。</p></div>
+      <div class="ways"><a class="btn" href="tel:0937680215">0937-680-215</a><a href="https://line.me/ti/p/~houdihu" target="_blank" rel="noopener">LINE ID：houdihu</a></div>
+    </div>
+  </section>
+</main>
+
+<dialog class="viewer" aria-label="放大照片"><img src="data:," alt=""><button type="button">關閉</button></dialog>
+<script>
+  const viewer = document.querySelector('.viewer'), big = viewer.querySelector('img');
+  document.querySelectorAll('.awards a').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    big.src = a.href;
+    big.alt = a.querySelector('img').alt;
+    viewer.showModal();
+  }));
+  viewer.addEventListener('click', e => { if (e.target !== big) viewer.close(); });
+</script>
+</body>
+</html>
